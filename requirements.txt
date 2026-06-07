@@ -1,0 +1,8 @@
+crewai==0.30.11
+litellm==1.35.30
+requests
+beautifulsoup4
+paramiko
+python-dotenv
+pydantic
+GitPython

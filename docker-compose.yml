@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  factory:
+    build: .
+    container_name: ai-factory
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    volumes:
+      - ./workspace:/app/workspace
+      - ./task:/app/task:ro            # <-- доступ к материалам только для чтения
+      - ./.env:/app/.env:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+    stdin_open: true
+    tty: true

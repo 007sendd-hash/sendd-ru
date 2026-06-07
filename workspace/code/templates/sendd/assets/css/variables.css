@@ -1,0 +1,32 @@
+:root {
+  /* Palette — §3.2  */
+  --color-bg:          #FFFFFF;
+  --color-bg-soft:     #F9F9FC;
+  --color-grad-start:  #C8B8F8;
+  --color-grad-mid:    #F5B8CE;
+  --color-grad-end:    #A8E6C8;
+  --color-text:        #2B2B2B;
+  --color-text-muted:  #9E8FB2;
+  --color-primary:     #7B5EA7;
+  --color-accent:      #3D9E72;
+  --color-border:      #E8E8EE;
+
+  /* Type */
+  --font-ui:           'Inter', Arial, sans-serif;
+  --font-heading:      'Cormorant Garamond', Georgia, serif;
+
+  /* 8 px grid */
+  --space-xs:  8px;
+  --space-sm:  16px;
+  --space-md:  24px;
+  --space-lg:  40px;
+  --space-xl:  80px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* Motion */
+  --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}

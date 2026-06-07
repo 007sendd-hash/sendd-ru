@@ -1,0 +1,47 @@
+/* ========================================================
+   Sendd — responsive.css
+   Breakpoints: 640 / 1024 / 1440
+   ======================================================== */
+
+/* Tablet — 1024 px and below */
+@media (max-width: 1024px) {
+  :root {
+    --space-xl: 60px;
+    --space-lg: 32px;
+  }
+
+  .hide-tablet {
+    display: none !important;
+  }
+}
+
+/* Mobile — 640 px and below */
+@media (max-width: 640px) {
+  :root {
+    --space-xl: 40px;
+    --space-lg: 24px;
+    --space-md: 16px;
+  }
+
+  .container {
+    padding: 0 var(--space-sm);
+  }
+
+  .hide-mobile {
+    display: none !important;
+  }
+
+  /* Stack grid on mobile */
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Large desktop — 1440 px and above */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1320px;
+  }
+}

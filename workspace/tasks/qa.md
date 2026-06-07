@@ -1,0 +1,1 @@
+Проверь код в workspace/code/.
